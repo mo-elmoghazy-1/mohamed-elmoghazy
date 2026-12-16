@@ -1,0 +1,387 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#100d11">
+<title>محمد المغازي</title>
+<meta name="description" content="محمد المغازي، مطوّر أنظمة إدارة وتطبيقات، ومؤسس مشارك في 2Moro.">
+<meta name="claude:search" content="الموقع الشخصي لمحمد المغازي بهوية شركته 2Moro الداكنة والعنابية. يعرض مشاريعه كدراسات حالة بصور حقيقية: سيستم كاشير وإدارة لصالة ألعاب وكافيه شغال فعلاً، سيستم مصنع تطريز، أبليكيشن أندرويد للمدير والموظفين بمساعد ذكي اسمه moro، تصوّر أبليكيشن لجيم، وموقع شركة 2Moro. فيه نبذة عنه وطريقة شغله ومهاراته ومساره ومقالات قصيرة وتواصل. يشبه مواقع البورتفوليو للمطورين وصفحات دراسات الحالة.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600&family=Readex+Pro:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+/* 2Moro identity, Future Burgundy: tokens copied from the company site */
+:root{color-scheme:dark;
+--bg:#100d11;--deep:#160f14;--panel:#1a1318;--panel2:#251a21;
+--ink:#f5f1f5;--mute:#bdb1bb;--dim:#8d7f8a;
+--brand:#58172f;--acc:#963254;--acc-t:#e48aaa;--hi:#b8a0d9;--third:#d1a76c;--edge:#e8a2bd;
+--paper:#f5f1f5;--line:rgba(184,160,217,.18);--ok:#7fd1a1;
+--head:"Readex Pro","IBM Plex Sans Arabic",system-ui,sans-serif;--body:"IBM Plex Sans Arabic","Readex Pro",system-ui,sans-serif}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.75 var(--body);overflow-x:clip;font-variant-numeric:tabular-nums;-webkit-font-smoothing:antialiased}
+h1,h2,h3{font-family:var(--head);line-height:1.12;margin:0;text-wrap:balance}
+p{margin:0}
+a{color:inherit}
+img{display:block;max-width:100%;height:auto}
+button{font:inherit;color:inherit;background:none;border:0;cursor:pointer;padding:0}
+::selection{background:var(--acc);color:var(--ink)}
+:focus-visible{outline:3px solid var(--edge);outline-offset:3px;border-radius:6px}
+.wrap{max-width:1240px;margin-inline:auto;padding-inline:max(5vw,16px)}
+.band{padding-block:clamp(64px,9vw,128px)}
+.lat{unicode-bidi:isolate}
+.kicker{display:inline-flex;gap:10px;align-items:center;color:var(--hi);font:500 15px var(--head);margin-bottom:18px}
+.kicker b{width:8px;height:8px;border-radius:50%;background:var(--third);flex:none}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:50px;padding:0 26px;border-radius:999px;font:600 16px var(--head);text-decoration:none;transition:filter .2s,background .2s}
+.btn.p{background:var(--acc);color:var(--ink);box-shadow:inset 0 0 0 1px color-mix(in srgb,var(--edge) 40%,transparent)}
+.btn.p:hover{filter:brightness(1.12)}
+.btn.s{color:var(--ink);box-shadow:inset 0 0 0 1.5px var(--line)}
+.btn.s:hover{background:rgba(255,255,255,.04)}
+.note{color:var(--dim);font-size:13.5px}
+
+/* header */
+header{position:sticky;top:0;z-index:30;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+header .wrap{display:flex;align-items:center;gap:22px;min-height:66px}
+.me{display:flex;align-items:center;gap:12px;text-decoration:none;flex:none;font:700 19px var(--head)}
+.me i{display:grid;place-items:center;width:38px;height:38px;border-radius:10px;background:var(--brand);color:var(--acc-t);font:700 17px var(--head);font-style:normal}
+nav{display:flex;gap:4px;overflow-x:auto;scrollbar-width:none;margin-inline-start:auto}
+nav::-webkit-scrollbar{display:none}
+nav a{flex:none;text-decoration:none;color:var(--mute);padding:10px 12px;border-radius:10px;font:500 15px var(--head);transition:color .2s,background .2s}
+nav a:hover{color:var(--ink);background:rgba(255,255,255,.04)}
+nav a.on{color:var(--acc-t)}
+
+/* hero */
+.hero{position:relative;overflow:hidden;border-bottom:1px solid var(--line)}
+.hero::before{content:"";position:absolute;inset:auto auto -30% -10%;width:70vw;height:70vw;max-width:900px;max-height:900px;background:radial-gradient(closest-side,rgba(88,23,47,.55),transparent);pointer-events:none}
+.slashes{position:absolute;inset:0;pointer-events:none;opacity:.5}
+.hero .wrap{position:relative;display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(32px,5vw,72px);align-items:center;padding-block:clamp(48px,7vw,96px)}
+.hero h1{font-size:clamp(52px,8.2vw,108px);font-weight:700;line-height:1;letter-spacing:-.01em}
+.hero h1 span{display:block;color:var(--acc-t)}
+.hero .lead{font-size:clamp(18px,1.6vw,21px);color:var(--mute);margin:22px 0 30px;max-width:34ch;line-height:1.7}
+.cta{display:flex;gap:12px;flex-wrap:wrap}
+.nums{display:grid;grid-template-columns:repeat(3,auto);justify-content:start;gap:8px 34px;margin-top:40px;padding-top:24px;border-top:1px solid var(--line)}
+.nums div{font-size:14px;color:var(--mute);line-height:1.4}
+.nums b{display:block;font:700 30px var(--head);color:var(--ink);margin-bottom:4px}
+.stage{position:relative;margin:0;cursor:zoom-in}
+.stage img{width:100%;aspect-ratio:16/10;object-fit:cover;border-radius:18px;box-shadow:0 0 0 1px var(--line),0 40px 80px -30px rgba(0,0,0,.8)}
+.stage figcaption{display:flex;justify-content:space-between;gap:12px;margin-top:14px;font-size:14px;color:var(--mute)}
+.live{display:inline-flex;align-items:center;gap:8px;color:var(--ok)}
+.live::before{content:"";width:7px;height:7px;border-radius:50%;background:currentColor;box-shadow:0 0 0 4px rgba(127,209,161,.15)}
+.hero .wrap>*{animation:up .7s cubic-bezier(.2,.7,.2,1) both}.hero .wrap>*+*{animation-delay:.12s}
+@keyframes up{from{opacity:0;transform:translateY(14px)}}
+
+/* section heads */
+.sh{display:flex;justify-content:space-between;align-items:end;gap:16px 40px;flex-wrap:wrap;margin-bottom:clamp(36px,5vw,64px)}
+.sh h2{font-size:clamp(32px,4.4vw,52px);font-weight:700}
+.sh p{color:var(--mute);max-width:44ch}
+
+/* project index */
+.index{list-style:none;margin:0 0 clamp(48px,6vw,80px);padding:0;border-top:1px solid var(--line)}
+.index a{display:grid;grid-template-columns:3.2em minmax(0,1fr) auto;gap:18px;align-items:center;padding:18px 4px;border-bottom:1px solid var(--line);text-decoration:none;transition:background .2s,padding .25s}
+.index a:hover{background:rgba(150,50,84,.08);padding-inline-start:14px}
+.index .n{font:600 15px var(--head);color:var(--dim)}
+.index .t{font:600 clamp(18px,2vw,22px) var(--head)}
+.badge{display:inline-flex;align-items:center;gap:7px;font:500 13px var(--head);padding:5px 12px;border-radius:999px;white-space:nowrap}
+.badge.g{color:var(--ok);background:rgba(127,209,161,.1)}
+.badge.b{color:var(--acc-t);background:rgba(228,138,170,.1)}
+.badge.y{color:var(--third);background:rgba(209,167,108,.12)}
+
+/* case studies */
+.case{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(28px,5vw,72px);align-items:start;padding-block:clamp(48px,6vw,88px);border-top:1px solid var(--line)}
+.case:nth-of-type(even) .txt{order:2}
+.case .txt{position:sticky;top:96px}
+.case .num{font:700 clamp(64px,8vw,104px)/.8 var(--head);color:var(--brand);display:block;margin-bottom:18px;-webkit-text-stroke:1px rgba(232,162,189,.35)}
+.case h3{font-size:clamp(28px,3.2vw,40px);font-weight:700;margin:14px 0 16px}
+.case .why{color:var(--mute);margin-bottom:22px}
+.case dl{margin:0 0 22px}
+.case dt{font:600 14px var(--head);color:var(--hi);margin-bottom:8px}
+.case ul.pts{margin:0;padding:0;list-style:none}
+.case ul.pts li{position:relative;padding-inline-start:22px;margin-bottom:8px;color:var(--ink)}
+.case ul.pts li::before{content:"";position:absolute;inset-inline-start:0;top:.78em;width:10px;height:2px;background:var(--acc-t);transform:rotate(-30deg)}
+.stack{display:flex;flex-wrap:wrap;gap:8px;list-style:none;padding:0;margin:0}
+.stack li{font:500 13px var(--body);color:var(--mute);padding:5px 11px;border-radius:8px;background:var(--panel);box-shadow:inset 0 0 0 1px var(--line);direction:ltr}
+.media .main{margin:0;border-radius:18px;overflow:hidden;background:var(--panel);box-shadow:0 0 0 1px var(--line);cursor:zoom-in}
+.media .main img{width:100%;aspect-ratio:16/10;object-fit:contain;transition:opacity .25s}
+.media .main.tall img{aspect-ratio:4/5;max-height:640px}
+.media .cap{display:flex;justify-content:space-between;gap:12px;font-size:14px;color:var(--mute);margin-top:12px}
+.thumbs{display:flex;gap:10px;margin-top:14px;overflow-x:auto;scrollbar-width:none;padding:3px}
+.thumbs::-webkit-scrollbar{display:none}
+.thumbs button{flex:none;width:clamp(76px,10vw,112px);border-radius:10px;overflow:hidden;background:var(--panel);opacity:.55;transition:opacity .2s,box-shadow .2s;box-shadow:0 0 0 1px var(--line)}
+.thumbs button:hover{opacity:.85}
+.thumbs button[aria-pressed=true]{opacity:1;box-shadow:0 0 0 2px var(--acc-t)}
+.thumbs img{width:100%;aspect-ratio:16/10;object-fit:cover}
+.site-tile{aspect-ratio:16/10;display:grid;place-items:center;gap:0;background:radial-gradient(closest-side,rgba(88,23,47,.6),transparent),var(--deep);border-radius:18px;box-shadow:0 0 0 1px var(--line);position:relative;overflow:hidden}
+.site-tile .card{background:var(--paper);border-radius:22px;padding:18px 26px}
+.site-tile .card img{width:clamp(150px,20vw,240px)}
+
+/* one system band */
+.one{background:var(--deep);border-block:1px solid var(--line)}
+.one .wrap{display:grid;grid-template-columns:minmax(0,6fr) minmax(0,5fr);gap:clamp(32px,5vw,80px);align-items:center}
+.one h2{font-size:clamp(32px,4.4vw,54px);font-weight:700;margin-bottom:20px}
+.one p{color:var(--mute);max-width:44ch}
+.one figure{margin:0;cursor:zoom-in}
+.one figure img{border-radius:18px;box-shadow:0 0 0 1px var(--line);aspect-ratio:4/5;object-fit:cover;width:100%}
+.rule{display:grid;gap:0;margin-top:30px;border-top:1px solid var(--line)}
+.rule div{display:grid;grid-template-columns:7.5em minmax(0,1fr);gap:16px;padding:14px 0;border-bottom:1px solid var(--line)}
+.rule b{font:600 15px var(--head);color:var(--third)}
+.rule span{color:var(--mute)}
+
+/* about */
+.about{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:clamp(32px,6vw,96px)}
+.about .say{font:600 clamp(24px,2.6vw,32px)/1.5 var(--head);margin-bottom:24px}
+.about .say em{font-style:normal;color:var(--acc-t)}
+.about p+p{margin-top:14px}
+.about .txt p{color:var(--mute);max-width:62ch}
+.ways{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(18px,3vw,36px);margin-top:clamp(36px,5vw,56px)}
+.ways div{border-top:2px solid var(--acc);padding-top:16px}
+.ways h3{font-size:19px;margin-bottom:8px}
+.ways p{color:var(--mute);font-size:15.5px}
+.path{list-style:none;margin:0;padding:0;border-inline-start:1px solid var(--line)}
+.path li{position:relative;padding:0 26px 28px}
+.path li::before{content:"";position:absolute;inset-inline-start:-6px;top:8px;width:11px;height:11px;border-radius:50%;background:var(--bg);box-shadow:inset 0 0 0 2px var(--acc-t)}
+.path li.now::before{background:var(--acc-t)}
+.path small{display:block;font:500 13px var(--head);color:var(--third);margin-bottom:4px}
+.path h3{font-size:19px;margin-bottom:4px}
+.path p{color:var(--mute);font-size:15px}
+.skills{margin-top:30px}
+.skills h3{font:600 14px var(--head);color:var(--hi);margin-bottom:12px}
+
+/* notes */
+.notes{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(18px,2.5vw,28px)}
+.post{display:flex;flex-direction:column;gap:10px;text-align:start;padding:26px;border-radius:16px;background:var(--panel);box-shadow:inset 0 0 0 1px var(--line);transition:background .2s,transform .2s}
+.post:hover{background:var(--panel2);transform:translateY(-2px)}
+.post .tag{font:500 13px var(--head);color:var(--third)}
+.post h3{font-size:21px;line-height:1.35}
+.post p{color:var(--mute);font-size:15px}
+.post .more{margin-top:auto;padding-top:8px;font:600 14px var(--head);color:var(--acc-t)}
+
+/* contact */
+.contact{position:relative;overflow:hidden;text-align:center}
+.contact::before{content:"";position:absolute;inset:auto 0 -60% 0;margin:auto;width:900px;max-width:120vw;height:700px;background:radial-gradient(closest-side,rgba(150,50,84,.35),transparent);pointer-events:none}
+.contact .wrap{position:relative}
+.contact h2{font-size:clamp(36px,6vw,76px);font-weight:700;max-width:16ch;margin:0 auto 18px}
+.contact p{color:var(--mute);max-width:46ch;margin:0 auto 28px}
+footer{border-top:1px solid var(--line);padding-block:26px}
+footer .wrap{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;color:var(--dim);font-size:14px}
+footer .co{display:flex;align-items:center;gap:12px}
+footer .co span.card{background:var(--paper);border-radius:10px;padding:6px 10px}
+footer .co img{width:74px}
+
+/* dialogs */
+dialog{border:0;padding:0;color:var(--ink);background:var(--panel);border-radius:18px;max-width:min(720px,94vw);width:100%;max-height:88vh;box-shadow:0 0 0 1px var(--line)}
+dialog[open]{animation:fade .25s ease both}
+@keyframes fade{from{opacity:0;transform:translateY(8px)}}
+dialog::backdrop{background:rgba(8,5,7,.82)}
+.rd{padding:clamp(24px,5vw,48px)}
+.rd .x{float:left;width:44px;height:44px;border-radius:50%;font-size:22px;box-shadow:inset 0 0 0 1px var(--line)}
+.rd .x:hover{background:var(--panel2)}
+.rd h2{font-size:clamp(26px,3.6vw,38px);margin:10px 0 20px}
+.rd p{color:var(--mute);font-size:17.5px;line-height:1.85;margin-bottom:14px}
+.rd p:first-of-type{color:var(--ink)}
+dialog.view{background:none;box-shadow:none;max-width:min(1100px,96vw)}
+dialog.view img{width:100%;max-height:82vh;object-fit:contain;border-radius:14px}
+dialog.view figcaption{color:var(--mute);font-size:14.5px;margin-top:10px;text-align:center}
+
+@media(max-width:900px){
+.hero .wrap,.case,.one .wrap,.about{grid-template-columns:minmax(0,1fr)}
+.case .txt{position:static}
+.case:nth-of-type(even) .txt{order:0}
+.notes,.ways{grid-template-columns:minmax(0,1fr)}
+.one figure{max-width:440px}
+}
+@media(max-width:620px){
+nav{-webkit-mask-image:linear-gradient(to left,#000 82%,transparent);mask-image:linear-gradient(to left,#000 82%,transparent);padding-inline-end:22px}
+.me span{display:none}
+.nums{grid-template-columns:repeat(3,minmax(0,1fr));gap:8px 16px}
+.nums b{font-size:24px}
+.index a{grid-template-columns:2.4em minmax(0,1fr)}
+.index .badge{grid-column:2;justify-self:start}
+.rule div{grid-template-columns:minmax(0,1fr);gap:2px}
+}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <a class="me" href="#top" aria-label="محمد المغازي، أعلى الصفحة"><i aria-hidden="true">م</i><span>محمد المغازي</span></a>
+    <nav id="nav" aria-label="أقسام الموقع">
+      <a href="#work">الأعمال</a><a href="#one">طريقتي</a><a href="#about">عني</a><a href="#notes">مقالات</a><a href="#contact">تواصل</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+<section class="hero" id="top">
+  <svg class="slashes" viewBox="0 0 1200 700" preserveAspectRatio="none" aria-hidden="true">
+    <g stroke="#e8a2bd" stroke-opacity=".22" stroke-width="1" stroke-dasharray="2 7"><line x1="1210" y1="40" x2="700" y2="720"/><line x1="560" y1="-20" x2="40" y2="700"/></g>
+    <g stroke="#963254" stroke-opacity=".5" stroke-width="1"><line x1="980" y1="-20" x2="520" y2="720"/></g>
+  </svg>
+  <div class="wrap">
+    <div>
+      <p class="kicker"><b></b>مطوّر أنظمة إدارة وتطبيقات · مؤسس مشارك في <span class="lat">2Moro</span></p>
+      <h1>محمد <span>المغازي</span></h1>
+      <p class="lead">أبني أنظمة كاشير وإدارة وتطبيقات أندرويد بالعربي، يفتحها صاحب المكان فيجد كل أرقامه أمامه، حتى لو انقطع الإنترنت.</p>
+      <div class="cta"><a class="btn p" href="#work">شاهد أعمالي</a><a class="btn s" href="#contact">ابدأ مشروعك</a></div>
+      <div class="nums">
+        <div><b>3</b>أنظمة بنيتها من الصفر</div>
+        <div><b>1</b>يعمل يوميًا عند عميل</div>
+        <div><b class="lat">moro</b>مساعد ذكي بالعربي</div>
+      </div>
+    </div>
+    <figure class="stage" data-v="pos-2">
+      <img src="img/pos-2.webp" width="1600" height="1000" alt="شاشة صالة الألعاب في نظام الكاشير: كل جهاز بوقته وحسابه" fetchpriority="high">
+      <figcaption><span class="live">يعمل الآن في صالة ألعاب وكافيه</span><span>البيانات في الصورة تجريبية</span></figcaption>
+    </figure>
+  </div>
+</section>
+
+<section class="band" id="work">
+  <div class="wrap">
+    <div class="sh"><div><p class="kicker"><b></b>الأعمال</p><h2>مشاريع بنيتها، وما زالت تعمل</h2></div><p>كل مشروع هنا حقيقي، والصور من الشاشات نفسها بعد استبدال البيانات ببيانات تجريبية.</p></div>
+    <ol class="index" id="index"></ol>
+    <div id="cases"></div>
+  </div>
+</section>
+
+<section class="band one" id="one">
+  <div class="wrap">
+    <div>
+      <p class="kicker"><b></b>طريقتي في العمل</p>
+      <h2>نظام واحد، يتشكّل حسب كل مكان</h2>
+      <p>لا أبيع قالبًا جاهزًا. كل مكان يختار الخصائص التي يحتاجها فقط، ويحمل النظام اسمه وألوانه، والمدير يحدد ما يراه كل موظف.</p>
+      <div class="rule">
+        <div><b>يعمل دون إنترنت</b><span>البيع لا يتوقف، والبيانات تتزامن مع السحابة عند عودة الاتصال.</span></div>
+        <div><b>أرقام بالعربي</b><span>تقارير واضحة، ومساعد يجيب صاحب المكان بجملة واحدة.</span></div>
+        <div><b>على المقاس</b><span>صالة ألعاب، أو مصنع، أو جيم: نفس الأساس بخصائص مختلفة.</span></div>
+      </div>
+    </div>
+    <figure data-v="gym-06"><img src="img/gym-06.webp" width="864" height="1080" loading="lazy" alt="نفس النظام على ثلاثة أماكن: صالة ألعاب ومصنع تطريز وجيم"></figure>
+  </div>
+</section>
+
+<section class="band" id="about">
+  <div class="wrap about">
+    <div class="txt">
+      <p class="kicker"><b></b>عني</p>
+      <p class="say">طالب جامعي أعمل إلى جانب دراستي، وأحب أن أبني الشيء الذي <em>يفتحه صاحب المحل كل صباح</em> ويعتمد عليه طوال اليوم.</p>
+      <p>شاركت في تأسيس <span class="lat">2Moro</span>، ومنها خرج نظام <span class="lat">moro</span>: كاشير وإدارة لصالة ألعاب وكافيه، ثم نظام لمصنع تطريز، وتطبيق أندرويد للمدير والموظفين فيه مساعد ذكي يجيب بالعربي.</p>
+      <p>أهتم بأن تكون الواجهة واضحة لمن يستخدمها، وأن تكون الأرقام صحيحة لمن يدفع. وأتعلّم الآن هندسة الذكاء الاصطناعي، لأبني مساعدات أذكى داخل الأنظمة نفسها.</p>
+      <div class="ways">
+        <div><h3>أبدأ من المكان</h3><p>أفهم كيف يعمل المكان فعلًا قبل أن أرسم أي شاشة.</p></div>
+        <div><h3>أسلّم شيئًا يعمل</h3><p>نظام يُستخدم في يوم عمل حقيقي، لا عرضًا جميلًا فقط.</p></div>
+        <div><h3>أبقى بعد التسليم</h3><p>صيانة وتحديثات مستمرة مع صاحب المكان.</p></div>
+      </div>
+    </div>
+    <div>
+      <ol class="path">
+        <li class="now"><small>الآن</small><h3>مؤسس مشارك، <span class="lat">2Moro</span></h3><p>أنظمة إدارة مخصّصة للمحلات والمصانع.</p></li>
+        <li><small>بالتوازي</small><h3>طالب جامعي</h3><p>أعمل في المشاريع إلى جانب الدراسة.</p></li>
+        <li><small>التالي</small><h3>هندسة الذكاء الاصطناعي</h3><p>مساعدات ذكية مربوطة ببيانات الأنظمة.</p></li>
+      </ol>
+      <div class="skills">
+        <h3>الأدوات التي أعمل بها</h3>
+        <ul class="stack"><li>React</li><li>TypeScript</li><li>Node.js</li><li>Supabase</li><li>SQLite</li><li>Electron</li><li>Capacitor</li><li>Android</li></ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="notes" style="padding-top:0">
+  <div class="wrap">
+    <div class="sh"><div><p class="kicker"><b></b>مقالات</p><h2>ملاحظات من الشغل</h2></div><p>قرارات صغيرة صنعت فرقًا كبيرًا في المشاريع.</p></div>
+    <div class="notes" id="list"></div>
+  </div>
+</section>
+
+<section class="band contact" id="contact">
+  <div class="wrap">
+    <p class="kicker"><b></b>تواصل</p>
+    <h2>عندك مكان يحتاج نظامًا؟</h2>
+    <p>احكِ لي كيف يعمل مكانك، وسأقترح عليك ما يناسبه فقط. راسلني من صفحتي على مستقل.</p>
+  </div>
+</section>
+</main>
+
+<footer><div class="wrap"><div class="co"><span class="card"><img src="img/logo.webp" width="320" height="165" alt="شعار 2Moro"></span><span>محمد المغازي · مؤسس مشارك</span></div><span>© 2026</span></div></footer>
+
+<dialog id="reader" aria-labelledby="rt"><div class="rd"><button class="x" id="close" aria-label="إغلاق">×</button><span class="badge y" id="rk"></span><h2 id="rt"></h2><div id="rb"></div></div></dialog>
+<dialog id="viewer" class="view" aria-label="عرض الصورة"><figure style="margin:0"><img id="vi" alt=""><figcaption><span id="vc"></span> · اضغط في أي مكان أو <span class="lat">Esc</span> للإغلاق</figcaption></figure></dialog>
+
+<script>
+{
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const lat=s=>esc(s).replace(/([A-Za-z0-9][A-Za-z0-9 .]*[A-Za-z0-9])/g,'<span class="lat">$1</span>');
+const P=k=>k.startsWith('gym-');   // portrait pitch shots
+
+// every picture used on the page, with its caption
+const pics={"pos-1":"نظام الكاشير مع تطبيق المدير","pos-2":"صالة الألعاب: كل جهاز بوقته وحسابه","pos-3":"الكافيه: الطلبات وتقسيم الحساب","pos-4":"تقارير الأرباح والوردية",
+"fab-1":"نظام مصنع التطريز","fab-2":"الرئيسية: الأوردرات والمكن","fab-3":"التشغيلات والإنتاج والتالف","fab-4":"التقرير الشهري",
+"app-1":"تطبيق moro للمدير والموظفين","app-2":"المدير يسأل moro عن المبيعات","app-3":"حضور الموظف بالبصمة","gym-03":"اسأل moro: يرد عليك بالأرقام","gym-04":"التقارير على الموبايل",
+"gym-07":"تصوّر تطبيق الجيم","gym-06":"نفس النظام على ثلاثة أماكن","gym-02":"لوحة المدير","gym-05":"حضور الموظف ومرتبه"};
+
+const cases=[
+ {id:"pos",title:"نظام كاشير وإدارة لصالة ألعاب وكافيه",badge:["g","يعمل في مكان حقيقي"],
+  why:"مكان واحد يجمع بولينج وبلياردو وبلايستيشن تُحسب بالوقت، وكافيه بطلبات على الطاولات، ولا يحتمل أن يتوقف البيع إذا انقطع الإنترنت.",
+  pts:["كل جهاز بحالته ووقته، والحساب يُحسب تلقائيًا بالدقيقة.","طلبات الكافيه، والخصم والخدمة، وتقسيم الحساب على أكثر من طريقة دفع.","الوردية والدرج، والمخزن يُخصم مع كل طلب.","تقارير أرباح يومية وأسبوعية وشهرية، وصلاحيات لكل مستخدم.","يعمل دون إنترنت ويتزامن مع السحابة عند عودة الاتصال."],
+  stack:["Electron","React","TypeScript","SQLite","Supabase"],shots:["pos-1","pos-2","pos-3","pos-4"]},
+ {id:"fab",title:"نظام إدارة مصنع تطريز",badge:["b","اتبنى بالكامل"],
+  why:"المطلوب متابعة كل أوردر من العيّنة حتى التسليم، ومعرفة أين يضيع الإنتاج في القطع التالفة.",
+  pts:["الأوردرات بالعيّنة والموافقة والكمية وموعد التسليم، وتنبيه للمتأخر.","حالة كل مكنة، وتسجيل كل تشغيلة بالعامل والإنتاج والتالف وسببه.","الخامات والمخزن وحسابات العملاء.","تقرير شهري يوضح أين يضيع المال، ومساعد يجيب صاحب المصنع."],
+  stack:["React","TypeScript","Supabase","Node.js"],shots:["fab-1","fab-2","fab-3","fab-4"]},
+ {id:"app",title:"تطبيق أندرويد للمدير والموظفين",badge:["b","مربوط بالنظام"],
+  why:"صاحب المكان لا يجلس أمام الكاشير طوال اليوم، ويحتاج أن يعرف ما يحدث من أي مكان.",
+  pts:["المبيعات والفواتير والأجهزة الشغّالة لحظة بلحظة.","«اسأل moro»: سؤال بالعربي عن المبيعات أو المخزن، والرد بالأرقام.","حضور وانصراف ببصمة الهاتف، ولا يُقبل إلا من داخل المحل.","الموظف يرى حضوره وتأخيره ومرتّبه أولًا بأول."],
+  stack:["React","Capacitor","Android","Supabase"],shots:["app-1","app-2","app-3","gym-03","gym-04"]},
+ {id:"gym",title:"تطبيق لجيم: تصوّر مبدئي",badge:["y","تصوّر مبدئي"],
+  why:"عرضت على جيم كيف يصبح النظام نفسه أداة لإدارة الأعضاء، بعد ضبطه على طريقة عمل الجيم.",
+  pts:["اشتراكات الأعضاء، وتنبيه قبل انتهائها.","دخول الأعضاء وحضورهم.","المدربون والحصص والحجز.","moro يجيب المدير عن الاشتراكات والدخل."],
+  stack:["React","Capacitor","Supabase"],shots:["gym-07","gym-02","gym-05"]},
+ {id:"site",title:"موقع شركة 2Moro",badge:["g","منشور"],
+  why:"موقع يشرح النظام لصاحب المحل، ويتركه يختار الخصائص التي يحتاجها ويرى التكلفة مباشرة.",
+  pts:["عرض ثلاثي الأبعاد للنظام وطريقة عمله.","أداة «ابنِ نظامك» لاختيار الخصائص وحساب التكلفة.","هوية 2Moro البصرية التي بُني بها هذا الموقع أيضًا."],
+  stack:["HTML","CSS","JavaScript"],shots:[]}];
+
+const pad=i=>String(i+1).padStart(2,'0');
+$('#index').innerHTML=cases.map((c,i)=>`<li><a href="#c-${c.id}"><span class="n">${pad(i)}</span><span class="t">${lat(c.title)}</span><span class="badge ${c.badge[0]}">${c.badge[1]}</span></a></li>`).join('');
+const sizes=k=>P(k)?['432','540']:['800','500'];
+$('#cases').innerHTML=cases.map((c,i)=>{
+ const tall=c.shots.length&&c.shots.every(P);
+ const media=c.shots.length?`<figure class="main${tall?' tall':''}" data-v="${c.shots[0]}"><img src="img/${c.shots[0]}.webp" width="${P(c.shots[0])?864:1600}" height="${P(c.shots[0])?1080:1000}" loading="lazy" alt="${esc(pics[c.shots[0]])}"></figure>
+  <div class="cap"><span class="ct">${lat(pics[c.shots[0]])}</span><span>بيانات تجريبية</span></div>
+  ${c.shots.length>1?`<div class="thumbs" role="group" aria-label="صور ${esc(c.title)}">${c.shots.map((k,j)=>`<button type="button" data-k="${k}" aria-pressed="${j===0}" aria-label="${esc(pics[k])}"><img src="img/${k}-s.webp" width="${sizes(k)[0]}" height="${sizes(k)[1]}" loading="lazy" alt=""></button>`).join('')}</div>`:''}`
+ :`<div class="site-tile"><span class="card"><img src="img/logo.webp" width="320" height="165" alt="شعار 2Moro"></span></div><div class="cap"><span>الهوية نفسها التي تراها في هذه الصفحة</span></div>`;
+ return `<article class="case" id="c-${c.id}"><div class="txt"><span class="num" aria-hidden="true">${pad(i)}</span><span class="badge ${c.badge[0]}">${c.badge[1]}</span><h3>${lat(c.title)}</h3><p class="why">${lat(c.why)}</p><dl><dt>ما بنيته</dt><dd style="margin:0"><ul class="pts">${c.pts.map(p=>`<li>${lat(p)}</li>`).join('')}</ul></dd></dl><ul class="stack">${c.stack.map(s=>`<li>${s}</li>`).join('')}</ul></div><div class="media">${media}</div></article>`}).join('');
+
+// switch a case's main shot
+$$('.thumbs button').forEach(b=>b.onclick=()=>{const m=b.closest('.media'),k=b.dataset.k,f=m.querySelector('.main'),im=f.querySelector('img');
+ f.dataset.v=k;im.src=`img/${k}.webp`;im.width=P(k)?864:1600;im.height=P(k)?1080:1000;im.alt=pics[k];m.querySelector('.ct').innerHTML=lat(pics[k]);
+ m.querySelectorAll('.thumbs button').forEach(x=>x.setAttribute('aria-pressed',x===b))});
+
+// image viewer
+const viewer=$('#viewer');
+$$('[data-v]').forEach(f=>f.addEventListener('click',()=>{const k=f.dataset.v;$('#vi').src=`img/${k}.webp`;$('#vi').alt=pics[k];$('#vc').textContent=pics[k];viewer.showModal()}));
+viewer.addEventListener('click',()=>viewer.close());
+
+// notes
+const posts=[
+ ["لماذا يجب أن يعمل الكاشير دون إنترنت؟","تقنية","انقطاع الإنترنت لا يجب أن يوقف البيع. هكذا صمّمت المزامنة.",["في محل حقيقي، الإنترنت ينقطع في أسوأ وقت: يوم الإجازة والمكان ممتلئ.","لذلك يحفظ النظام كل عملية على الجهاز أولًا، ثم يرسلها إلى السحابة عند عودة الاتصال بالترتيب نفسه، فلا تضيع فاتورة ولا تتكرر.","النتيجة أن الكاشير لا يشعر بالانقطاع، وصاحب المكان يرى أرقامه كاملة في التطبيق بعدها بدقائق."]],
+ ["مساعد يجيب صاحب المحل بالعربي","ذكاء اصطناعي","بدل البحث في التقارير، يسأل: كم كانت مبيعات أمس؟",["معظم أصحاب المحلات لا يحبون الجداول، لذلك أضفت مساعدًا اسمه moro.","يكتب المدير سؤاله بالعربي، فيقرأ المساعد التقارير ويرد بالأرقام: المبيعات، والأصناف التي قاربت على النفاد، ومن تأخر من الموظفين.","الفكرة ليست الذكاء نفسه، بل أن تصل المعلومة لمن يحتاجها في جملة واحدة."]],
+ ["التالف في المصنع: الرقم الذي لا يحسبه أحد","تجربة","تسجيل سبب كل قطعة تالفة يوضح أين يضيع المال.",["القطع التالفة سهل أن تُرمى دون أن يسجّلها أحد.","لذلك أضفت لكل تشغيلة حقلًا للتالف وسببه: خيط مقطوع، لون خطأ، مكان خطأ.","ومع نهاية الشهر يوضح التقرير أي سبب يتكرر وعند أي مكنة، فيصبح الحل واضحًا."]]];
+const reader=$('#reader');
+$('#list').innerHTML=posts.map((p,i)=>`<button type="button" class="post" data-p="${i}"><span class="tag">${p[1]}</span><h3>${lat(p[0])}</h3><p>${lat(p[2])}</p><span class="more">اقرأ ←</span></button>`).join('');
+$$('.post').forEach(b=>b.onclick=()=>{const p=posts[+b.dataset.p];$('#rk').textContent=p[1];$('#rt').innerHTML=lat(p[0]);$('#rb').innerHTML=p[3].map(x=>`<p>${lat(x)}</p>`).join('');reader.showModal()});
+$('#close').onclick=()=>reader.close();
+reader.addEventListener('click',e=>{if(e.target===reader)reader.close()});
+
+// nav state
+const links=$$('#nav a');
+const spy=new IntersectionObserver(es=>es.forEach(en=>{if(en.isIntersecting)links.forEach(a=>a.classList.toggle('on',a.getAttribute('href')==='#'+en.target.id))}),{rootMargin:'-45% 0px -50% 0px'});
+links.forEach(a=>{const s=$(a.getAttribute('href'));s&&spy.observe(s)});
+}
+</script>
+</body>
+</html>
