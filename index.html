@@ -148,6 +148,13 @@ section{padding:clamp(72px,9vw,130px) 0}
 .site:hover{background:#661c37}
 .site .go{display:flex;justify-content:space-between;align-items:center;margin-top:26px;font:600 15.5px var(--head)}
 .site .go img{width:84px;border-radius:6px}
+.vb{grid-column:1/-1;display:grid;grid-template-columns:minmax(0,.95fr) minmax(0,1.05fr);gap:clamp(20px,3vw,36px);align-items:center;padding:28px;border-radius:18px;background:#160e12;box-shadow:inset 0 0 0 1px #3e232b;text-decoration:none;color:inherit;transition:box-shadow .2s}
+.vb:hover{box-shadow:inset 0 0 0 1px #d27795}
+.vb .tagline{color:#d27795}
+.vb h3{font-size:22px}
+.vb p{color:var(--mute);font-size:15.5px;margin-top:8px}
+.vb .go{display:inline-block;margin-top:22px;font:600 15.5px var(--head);color:#f0eeed;border-bottom:1px solid #d27795;padding-bottom:2px}
+.vb img{width:100%;height:auto;display:block;border-radius:12px;box-shadow:0 0 0 1px #3e232b}
 
 /* how */
 .how{list-style:none;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-top:1.5px dashed rgba(245,241,245,.18)}
@@ -229,6 +236,7 @@ dialog::backdrop{background:rgba(8,5,8,.88)}
  .nav .talk{position:absolute;top:12px;left:var(--pad);background:var(--brand);border-color:var(--brand);padding:0 18px}
  html{scroll-padding-top:120px}
  .hero .wrap,.pos,.fab,.app .head,.more,.about,.contact .wrap{grid-template-columns:minmax(0,1fr)}
+ .vb{grid-template-columns:minmax(0,1fr)}
  .printer{max-width:400px}
  .fab .txt{order:-1}
  .phones{grid-template-columns:repeat(2,minmax(0,1fr))}
@@ -393,6 +401,15 @@ dialog::backdrop{background:rgba(8,5,8,.88)}
      <p style="color:#ead9e1">موقع تعريفي فيه حاسبة بتخلي الزائر يختار الخصائص ويشوف التكلفة على طول.</p>
     </div>
     <span class="go"><span>افتح الموقع ←</span><img src="img/logo.webp" width="320" height="165" alt=""></span>
+   </a>
+   <a class="vb" id="c-vb" href="villa-bowling/" target="_blank" rel="noopener">
+    <div>
+     <p class="tagline">منشور</p>
+     <h3>موقع فيلا بولينج</h3>
+     <p>موقع لصالة ألعاب وكافيه. فوق فيه حارة بولينج متحركة الزائر يقدر يرمي فيها الكورة بنفسه ويشوف البينز وهي بتقع، والألوان من هوية المكان نفسه.</p>
+     <span class="go">افتح الموقع ←</span>
+    </div>
+    <img src="img/vb-lane.webp" width="1282" height="761" alt="حارة البولينج المتحركة في موقع فيلا بولينج" loading="lazy">
    </a>
   </div>
  </div>
